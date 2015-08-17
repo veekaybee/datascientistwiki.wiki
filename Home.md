@@ -1,6 +1,6 @@
 ## Introduction
 
-Welcome to the data science wiki. This is meant to be a repository for links and resources discussed in the [Data Scientist Slack](https://docs.google.com/forms/d/1wJMsrzt1qMVDTkrKNzXikR8yfowQWaHzwngFavkyLu0/viewform) channel. 
+Welcome to the data science wiki. This is meant to be a repository for links and resources discussed in the [Data Scientist Slack](https://docs.google.com/forms/d/1wJMsrzt1qMVDTkrKNzXikR8yfowQWaHzwngFavkyLu0/viewform) channel.  There are two sections: One for general Big Picture ideas like blog posts about data science, how to get started, etc. The other is links to specific pages about specific languages like R or specific concepts like deep learning. Please add and enjoy!
 
 * Blog Posts
 
@@ -9,13 +9,22 @@ Welcome to the data science wiki. This is meant to be a repository for links and
 
 * [GitHub Repos](https://github.com/veekaybee/datascientistwiki/wiki/Helpful-GitHub-Repos) -includes links to GitHub repos that help with learning data science including free books, IPython Notebooks, etc. 
 
-* "How do I get started with Data Science?"
+* ["How do I get started with Data Science?"](https://github.com/veekaybee/datascientistwiki/wiki/Getting-Started-with-Data-Science) - All the links and blog posts relevant for a beginner
+
+* Websites - List of links of websites people visit commonly when reading about data science. 
 
 
 
 ##Specific Areas of Concentration
 
+* Algorithms
+* Data Pipelines
+* Deep Learning
 * NoSQL
 * Machine Learning 
-* List of Technologies 
+* Languages (R, Python, Julia)
+* Optimization
+* Software (Tableau, RStudio, Matlab, SAS)
 * Visualization
+* Web Services
+* Web Scraping
