@@ -11,7 +11,7 @@ Welcome to the data science wiki. This is meant to be a repository for links and
 
 * ["How do I get started with Data Science?"](https://github.com/veekaybee/datascientistwiki/wiki/Getting-Started-with-Data-Science) - All the links and blog posts relevant for a beginner
 
-* Websites - List of links of websites people visit commonly when reading about data science. 
+* [Websites](https://github.com/veekaybee/datascientistwiki/wiki/Sites) - List of links of websites people visit commonly when reading about data science. 
 
 
 
