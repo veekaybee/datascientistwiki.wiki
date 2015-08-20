@@ -22,7 +22,7 @@ Welcome to the data science wiki. This is meant to be a repository for links and
 * Deep Learning
 * NoSQL
 * [Machine Learning](https://github.com/veekaybee/datascientistwiki/wiki/Machine-Learning)
-* Languages (R, Python, Julia)
+* [Languages](https://github.com/veekaybee/datascientistwiki/wiki/Languages) (R, Python, Julia,etc.)
 * Optimization
 * Software (Tableau, RStudio, Matlab, SAS)
 * Visualization
