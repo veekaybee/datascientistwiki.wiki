@@ -1,0 +1,2 @@
+* [Distribution of Relationships](http://www.johndcook.com/blog/distribution_chart/)
+* [Typical Historgram Shapes and What They Mean](http://asq.org/learn-about-quality/data-collection-analysis-tools/overview/histogram2.html)
