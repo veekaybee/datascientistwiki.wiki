@@ -21,7 +21,7 @@ Welcome to the data science wiki. This is meant to be a repository for links and
 * [Data Journalism](https://github.com/veekaybee/datascientistwiki/wiki/Data-Journalism) - what it is, links related to it, etc. 
 * Data Pipelines
 * Deep Learning
-* NoSQL
+* [NoSQL](https://github.com/veekaybee/datascientistwiki/wiki/NoSQL) -Hadoop, etc. 
 * [Machine Learning](https://github.com/veekaybee/datascientistwiki/wiki/Machine-Learning)
 * [Languages](https://github.com/veekaybee/datascientistwiki/wiki/Languages) (R, Python, Julia,etc.)
 * Optimization
