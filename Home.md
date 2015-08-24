@@ -2,7 +2,7 @@
 
 Welcome to the data science wiki. This is meant to be a repository for links and resources discussed in the [Data Scientist Slack](https://docs.google.com/forms/d/1wJMsrzt1qMVDTkrKNzXikR8yfowQWaHzwngFavkyLu0/viewform) channel.  There are two sections: One for general Big Picture ideas like blog posts about data science, how to get started, etc. The other is links to specific pages about specific languages like R or specific concepts like deep learning. Please add and enjoy!
 
-* Blog Posts
+* [Blog Posts] (https://github.com/veekaybee/datascientistwiki/wiki/Blog-Posts) - Includes all recent interesting data science blog posts by category
 
 * [Books](https://github.com/veekaybee/datascientistwiki/wiki/Books) Includes everything from machine learning to statistics to visualization with links to Amazon pages
     * Free Books: Academic and other books available as PDFs
