@@ -1,0 +1,1 @@
+*[Statistical Formulas for Programmers](http://www.evanmiller.org/statistical-formulas-for-programmers.html)
