@@ -18,6 +18,7 @@ Welcome to the data science wiki. This is meant to be a repository for links and
 ##Specific Areas of Concentration
 
 * [Algorithms](https://github.com/veekaybee/datascientistwiki/wiki/Algorithms) - Both compsci and statistical algorithms
+* Data Journalism
 * Data Pipelines
 * Deep Learning
 * NoSQL
