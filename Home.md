@@ -5,7 +5,7 @@ Welcome to the data science wiki. This is meant to be a repository for links and
 * [Blog Posts] (https://github.com/veekaybee/datascientistwiki/wiki/Blog-Posts) - Includes all recent interesting data science blog posts by category
 
 * [Books](https://github.com/veekaybee/datascientistwiki/wiki/Books) Includes everything from machine learning to statistics to visualization with links to Amazon pages
-    * Free Books: Academic and other books available as PDFs
+    * [Free Books](https://github.com/veekaybee/datascientistwiki/wiki/Free-Books): Academic and other books available as PDFs
 
 * [GitHub Repos](https://github.com/veekaybee/datascientistwiki/wiki/Helpful-GitHub-Repos) -includes links to GitHub repos that help with learning data science including free books, IPython Notebooks, etc. 
 
