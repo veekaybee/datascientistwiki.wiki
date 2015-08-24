@@ -3,12 +3,17 @@ This page includes links to all relevant data science books across all fields of
 ## Getting Started with Data Science
 
 * John Foreman - [Data Smart](http://www.amazon.com/Data-Smart-Science-Transform-Information)- Doing data science in Excel. Gateway drug into the world of analysis. :)
+* Al Sweigart -[Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) - Intro to Python programming using mundane office tasks like renaming folders/spreadsheets. 
 
 
 ## Algorithms 
 
 
 ##NoSQL
+
+## Python
+
+
 
 
 ## Pop Data Science
