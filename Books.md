@@ -20,6 +20,10 @@ This page includes links to all relevant data science books across all fields of
 
 * Christian Rudder - [Dataclysm](http://www.amazon.com/Dataclysm-When-Think-Ones-Looking/dp/0385347375) (2014) - Book from co-founder of OKCupid about how startups with data are playgrounds for social scientists and some of the habits he uncovers by playing with OkCupid's dating data. 
 
+## Stats
+
+* Alex Reinhart- [Statistics Done Wrong](http://www.statisticsdonewrong.com/#the-woefully-complete-guide) - Good intro guide to statistic theory 
+
 
 ## Visualization 
 
